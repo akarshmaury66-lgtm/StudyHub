@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b1c">
+  <meta name="description" content="StudyHub - Learn, Practice, Succeed. Your complete learning platform.">
+
+  <title>StudyHub | Learn • Practice • Succeed</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- BACKGROUND EFFECTS -->
+  <canvas id="particles"></canvas>
+  <div class="cursor-glow"></div>
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-book">✦</div>
+    <h2>Study<span class="gradient-text">Hub</span></h2>
+    <p>Preparing your learning universe...</p>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <a href="#home" class="logo">
+      <span class="logo-icon">✦</span>
+      <span>Study<span class="gradient-text">Hub</span></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#courses">Courses</a>
+      <a href="#resources">Resources</a>
+      <a href="#practice">Practice</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#premium">Premium</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="btn btn-outline" data-open-login>Login</button>
+      <button class="btn btn-primary" data-open-signup>Join StudyHub</button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+    <section class="hero section" id="home">
+
+      <div class="hero-content reveal">
+
+        <div class="eyebrow">
+          <span class="live-dot"></span>
+          YOUR COMPLETE LEARNING PLATFORM
+        </div>
+
+        <h1>
+          Learn Better.<br>
+          Practice Smarter.<br>
+          <span class="gradient-text">Achieve More.</span>
+        </h1>
+
+        <p class="hero-description">
+          एक ही जगह पर पढ़ाई, नोट्स, पिछले वर्षों के प्रश्न,
+          ऑनलाइन टेस्ट और अपनी तैयारी का विश्लेषण।
+          आज से अपनी learning journey शुरू करें।
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#courses" class="btn btn-primary btn-large">
+            Explore Courses →
+          </a>
+
+          <a href="#features" class="btn btn-outline btn-large">
+            Discover Features
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <strong>24/7</strong>
+            <span>Learning Access</span>
+          </div>
+
+          <div>
+            <strong>∞</strong>
+            <span>Practice Opportunities</span>
+          </div>
+
+          <div>
+            <strong>1</strong>
+            <span>Learning Platform</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="hero-visual reveal">
+
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="hero-book">
+          <div class="book-glow"></div>
+
+          <div class="book-cover">
+            <div class="book-pages">
+              <div class="book-page left-page"></div>
+              <div class="book-page right-page"></div>
+            </div>
+
+            <div class="book-symbol">✦</div>
+            <div class="book-title">StudyHub</div>
+            <div class="book-subtitle">LEARN • PRACTICE • SUCCEED</div>
+          </div>
+        </div>
+
+        <div class="floating-card card-top">
+          <span>⚡</span>
+          <div>
+            <strong>Smart Learning</strong>
+            <small>Learn at your pace</small>
+          </div>
+        </div>
+
+        <div class="floating-card card-bottom">
+          <span>🎯</span>
+          <div>
+            <strong>Track Progress</strong>
+            <small>Improve every day</small>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section" id="features">
+
+      <div class="section-heading reveal">
+        <span class="section-tag">STUDYHUB FEATURES</span>
+
+        <h2>
+          Everything You Need to
+          <span class="gradient-text">Learn</span>
+        </h2>
+
+        <p>पढ़ाई से लेकर परीक्षा की तैयारी तक सभी जरूरी सुविधाएँ।</p>
+      </div>
+
+      <div class="feature-grid">
+
+        <article class="feature-card reveal">
+          <div class="feature-icon">📚</div>
+          <h3>Study Notes</h3>
+          <p>विषय और चैप्टर के अनुसार नोट्स और PDF।</p>
+          <a href="#resources">Explore Notes →</a>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="feature-icon">📄</div>
+          <h3>Previous Year Questions</h3>
+          <p>पिछले वर्षों के प्रश्नपत्र और उनके समाधान।</p>
+          <a href="#resources">Explore PYQ →</a>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="feature-icon">📝</div>
+          <h3>Mock Tests</h3>
+          <p>समय सीमा के साथ ऑनलाइन परीक्षा का अभ्यास।</p>
+          <a href="#exam">Start Test →</a>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="feature-icon">🧠</div>
+          <h3>Question Arena</h3>
+          <p>Practice, Challenge और Exam Mode।</p>
+          <a href="#practice">Explore Arena →</a>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="feature-icon">📊</div>
+          <h3>Performance Analysis</h3>
+          <p>स्कोर, गलत उत्तर और कमजोर विषयों का विश्लेषण।</p>
+          <a href="#analysis">View Analysis →</a>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="feature-icon">🤖</div>
+          <h3>AI Study Assistant</h3>
+          <p>पढ़ाई और सवालों को समझने में सहायता।</p>
+          <a href="#ai-assistant">Explore Assistant →</a>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="feature-icon">📅</div>
+          <h3>Study Planner</h3>
+          <p>रोज के लक्ष्य और पढ़ाई का शेड्यूल।</p>
+          <a href="#planner">Create Plan →</a>
+        </article>
+
+        <article class="feature-card reveal">
+          <div class="feature-icon">🏆</div>
+          <h3>Leaderboard</h3>
+          <p>अपनी अभ्यास प्रगति और उपलब्धियाँ देखें।</p>
+          <a href="#leaderboard">View Leaderboard →</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- COURSE EXPLORER -->
+    <section class="section" id="courses">
+
+      <div class="section-heading reveal">
+        <span class="section-tag">COURSE LIBRARY</span>
+
+        <h2>
+          Explore Your
+          <span class="gradient-text">Learning Path</span>
+        </h2>
+
+        <p>अपने कोर्स से शुरू करके विषय और चैप्टर तक पहुँचें।</p>
+      </div>
+
+      <div class="course-explorer reveal">
+
+        <div class="explorer-header">
+          <h3>Course Explorer</h3>
+          <span class="status-label">LEARNING LIBRARY</span>
+        </div>
+
+        <div class="explorer-filters">
+
+          <div class="filter-group">
+            <label for="courseSelect">Select Course</label>
+            <select id="courseSelect">
+              <option value="">Choose Course</option>
+              <option value="diploma">Diploma</option>
+              <option value="iti">ITI</option>
+              <option value="school">School</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="branchSelect">Select Branch</label>
+            <select id="branchSelect">
+              <option value="">Choose Branch</option>
+              <option value="computer-science">Computer Science</option>
+              <option value="electrical">Electrical</option>
+              <option value="mechanical">Mechanical</option>
+              <option value="civil">Civil</option>
+              <option value="electronics">Electronics</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="semesterSelect">Select Semester</label>
+            <select id="semesterSelect">
+              <option value="">Choose Semester</option>
+              <option value="1">Semester 1</option>
+              <option value="2">Semester 2</option>
+              <option value="3">Semester 3</option>
+              <option value="4">Semester 4</option>
+              <option value="5">Semester 5</option>
+              <option value="6">Semester 6</option>
+            </select>
+          </div>
+
+          <button class="btn btn-primary" id="exploreCourse">
+            Explore →
+          </button>
+
+        </div>
+
+        <div class="explorer-result" id="explorerResult">
+          <div class="empty-state">
+            <span>📘</span>
+            <h3>Choose Your Learning Path</h3>
+            <p>Course, Branch और Semester चुनकर आगे बढ़ें।</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- SUBJECTS -->
+      <div class="section-heading sub-heading reveal">
+        <span class="section-tag">POPULAR SUBJECTS</span>
+        <h2>Explore <span class="gradient-text">Subjects</span></h2>
+      </div>
+
+      <div class="subject-grid">
+
+        <article class="subject-card reveal">
+          <div class="subject-icon">💻</div>
+          <h3>Computer Science</h3>
+          <p>Programming, Computer Fundamentals और IT।</p>
+          <button class="text-button" data-subject="Computer Science">Explore Subject →</button>
+        </article>
+
+        <article class="subject-card reveal">
+          <div class="subject-icon">⚡</div>
+          <h3>Electrical</h3>
+          <p>Electrical Fundamentals और Circuits।</p>
+          <button class="text-button" data-subject="Electrical">Explore Subject →</button>
+        </article>
+
+        <article class="subject-card reveal">
+          <div class="subject-icon">⚙️</div>
+          <h3>Mechanical</h3>
+          <p>Engineering Mechanics और Machines।</p>
+          <button class="text-button" data-subject="Mechanical">Explore Subject →</button>
+        </article>
+
+        <article class="subject-card reveal">
+          <div class="subject-icon">🏗️</div>
+          <h3>Civil</h3>
+          <p>Construction और Civil Engineering।</p>
+          <button class="text-button" data-subject="Civil">Explore Subject →</button>
+        </article>
+
+      </div>
+
+      <!-- CHAPTER LIBRARY -->
+      <div class="chapter-library reveal" id="chapterLibrary">
+
+        <div class="section-heading">
+          <span class="section-tag">CHAPTER LIBRARY</span>
+          <h2>Learn Chapter by <span class="gradient-text">Chapter</span></h2>
+          <p>हर चैप्टर के लिए अलग-अलग learning resources।</p>
+        </div>
+
+        <div class="chapter-list">
+
+          <details class="chapter-item">
+            <summary>
+              <span>Chapter 01 — Introduction</span>
+              <span class="chapter-count">4 Resources</span>
+            </summary>
+
+            <div class="chapter-resources">
+              <button data-resource="Chapter 01 Notes">📘 Notes</button>
+              <button data-resource="Chapter 01 Important Questions">⭐ Important Questions</button>
+              <button data-resource="Chapter 01 PYQ">📄 Previous Year Questions</button>
+              <button data-resource="Chapter 01 Practice">🧠 Practice Questions</button>
+            </div>
+          </details>
+
+          <details class="chapter-item">
+            <summary>
+              <span>Chapter 02 — Fundamentals</span>
+              <span class="chapter-count">4 Resources</span>
+            </summary>
+
+            <div class="chapter-resources">
+              <button data-resource="Chapter 02 Notes">📘 Notes</button>
+              <button data-resource="Chapter 02 Important Questions">⭐ Important Questions</button>
+              <button data-resource="Chapter 02 PYQ">📄 Previous Year Questions</button>
+              <button data-resource="Chapter 02 Practice">🧠 Practice Questions</button>
+            </div>
+          </details>
+
+          <details class="chapter-item">
+            <summary>
+              <span>Chapter 03 — Advanced Topics</span>
+              <span class="chapter-count">4 Resources</span>
+            </summary>
+
+            <div class="chapter-resources">
+              <button data-resource="Chapter 03 Notes">📘 Notes</button>
+              <button data-resource="Chapter 03 Important Questions">⭐ Important Questions</button>
+              <button data-resource="Chapter 03 PYQ">📄 Previous Year Questions</button>
+              <button data-resource="Chapter 03 Practice">🧠 Practice Questions</button>
+            </div>
+          </details>
+
+        </div>
+      </div>
+
+    </section>
+        <!-- RESOURCES -->
+    <section class="section" id="resources">
+
+      <div class="section-heading reveal">
+        <span class="section-tag">STUDY MATERIAL</span>
+        <h2>All Your <span class="gradient-text">Resources</span></h2>
+        <p>अपनी जरूरत के अनुसार अध्ययन सामग्री खोजें।</p>
+      </div>
+
+      <div class="resource-toolbar reveal">
+
+        <input
+          type="search"
+          id="resourceSearch"
+          placeholder="Search notes, subjects, PYQ..."
+          aria-label="Search resources"
+        >
+
+        <select id="resourceFilter">
+          <option value="all">All Resources</option>
+          <option value="notes">Study Notes</option>
+          <option value="pyq">Previous Year Questions</option>
+          <option value="important">Important Questions</option>
+          <option value="pdf">PDF Resources</option>
+        </select>
+
+      </div>
+
+      <div class="resource-grid" id="resourceGrid">
+
+        <article class="resource-card reveal" data-category="notes">
+          <div class="resource-icon">📘</div>
+          <span class="resource-type">NOTES</span>
+          <h3>Study Notes</h3>
+          <p>विषय के अनुसार अध्ययन नोट्स।</p>
+          <button class="btn btn-outline" data-resource="Study Notes">Open Resource</button>
+        </article>
+
+        <article class="resource-card reveal" data-category="pyq">
+          <div class="resource-icon">📄</div>
+          <span class="resource-type">PYQ</span>
+          <h3>Previous Year Papers</h3>
+          <p>पिछले वर्षों के प्रश्नपत्र।</p>
+          <button class="btn btn-outline" data-resource="Previous Year Papers">Open Resource</button>
+        </article>
+
+        <article class="resource-card reveal" data-category="important">
+          <div class="resource-icon">⭐</div>
+          <span class="resource-type">IMPORTANT</span>
+          <h3>Important Questions</h3>
+          <p>परीक्षा की तैयारी के लिए जरूरी प्रश्न।</p>
+          <button class="btn btn-outline" data-resource="Important Questions">Open Resource</button>
+        </article>
+
+        <article class="resource-card reveal" data-category="pdf">
+          <div class="resource-icon">📂</div>
+          <span class="resource-type">PDF</span>
+          <h3>PDF Library</h3>
+          <p>उपलब्ध PDF सामग्री एक जगह।</p>
+          <button class="btn btn-outline" data-resource="PDF Library">Open Resource</button>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- PRACTICE ARENA -->
+    <section class="section practice-section" id="practice">
+
+      <div class="section-heading reveal">
+        <span class="section-tag">QUESTION ARENA</span>
+        <h2>Enter the <span class="gradient-text">Practice Arena</span></h2>
+        <p>अपनी तैयारी के अनुसार अभ्यास का तरीका चुनें।</p>
+      </div>
+
+      <div class="arena-grid">
+
+        <article class="arena-card reveal">
+          <div class="arena-icon">📖</div>
+          <h3>Practice Mode</h3>
+          <p>बिना दबाव के प्रश्नों का अभ्यास करें और समाधान समझें।</p>
+          <button class="btn btn-primary" data-mode="practice">Start Practice</button>
+        </article>
+
+        <article class="arena-card reveal">
+          <div class="arena-icon">⏱️</div>
+          <h3>Exam Mode</h3>
+          <p>समय सीमा और परीक्षा जैसे वातावरण में टेस्ट दें।</p>
+          <button class="btn btn-primary" data-mode="exam">Start Exam</button>
+        </article>
+
+        <article class="arena-card reveal">
+          <div class="arena-icon">🔥</div>
+          <h3>Challenge Mode</h3>
+          <p>अपनी समझ और प्रश्न हल करने की क्षमता को चुनौती दें।</p>
+          <button class="btn btn-primary" data-mode="challenge">Start Challenge</button>
+        </article>
+
+      </div>
+
+      <!-- QUICK QUESTION -->
+      <div class="question-card reveal" id="quickQuestion">
+
+        <div class="question-top">
+          <span>QUICK QUESTION</span>
+          <span class="question-number">QUESTION 01</span>
+        </div>
+
+        <h3>भारत की राजधानी क्या है?</h3>
+
+        <div class="answer-options">
+          <button class="answer-option" data-answer="Mumbai">A. Mumbai</button>
+          <button class="answer-option" data-answer="New Delhi">B. New Delhi</button>
+          <button class="answer-option" data-answer="Kolkata">C. Kolkata</button>
+          <button class="answer-option" data-answer="Chennai">D. Chennai</button>
+        </div>
+
+        <p id="answerFeedback" class="answer-feedback" aria-live="polite">
+          अपना उत्तर चुनें।
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- EXAM CENTER -->
+    <section class="section" id="exam">
+
+      <div class="section-heading reveal">
+        <span class="section-tag">ONLINE EXAM CENTER</span>
+        <h2>Test Your <span class="gradient-text">Preparation</span></h2>
+        <p>परीक्षा की तैयारी के लिए टेस्ट और मॉक एग्जाम।</p>
+      </div>
+
+      <div class="exam-grid">
+
+        <article class="exam-card reveal">
+          <div class="exam-icon">📝</div>
+          <h3>Mock Test</h3>
+          <p>निर्धारित समय में सवाल हल करें।</p>
+          <ul>
+            <li>Multiple Choice Questions</li>
+            <li>Timer Based Test</li>
+            <li>Score and Result</li>
+          </ul>
+          <button class="btn btn-primary" data-exam="mock">Start Mock Test</button>
+        </article>
+
+        <article class="exam-card reveal">
+          <div class="exam-icon">🎓</div>
+          <h3>Subject Test</h3>
+          <p>किसी एक विषय की तैयारी जाँचें।</p>
+          <ul>
+            <li>Subject-wise Questions</li>
+            <li>Topic Selection</li>
+            <li>Performance Report</li>
+          </ul>
+          <button class="btn btn-primary" data-exam="subject">Start Subject Test</button>
+        </article>
+
+        <article class="exam-card reveal">
+          <div class="exam-icon">🏆</div>
+          <h3>Full Exam Simulator</h3>
+          <p>परीक्षा जैसा अभ्यास अनुभव।</p>
+          <ul>
+            <li>Next / Previous Questions</li>
+            <li>Mark for Review</li>
+            <li>Submit and Results</li>
+          </ul>
+          <button class="btn btn-primary" data-exam="full">Open Simulator</button>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- DASHBOARD -->
+    <section class="section" id="dashboard">
+
+      <div class="section-heading reveal">
+        <span class="section-tag">STUDENT DASHBOARD</span>
+        <h2>Your Learning <span class="gradient-text">Dashboard</span></h2>
+        <p>अपनी पढ़ाई, टेस्ट और लक्ष्य की प्रगति देखें।</p>
+      </div>
+
+      <div class="dashboard-welcome reveal">
+        <div>
+          <span class="dashboard-greeting">WELCOME TO STUDYHUB</span>
+          <h3>Hello, Student! 👋</h3>
+          <p>आज का दिन कुछ नया सीखने का मौका है।</p>
+        </div>
+
+        <button class="btn btn-outline" data-open-login>Login to Your Account</button>
+      </div>
+
+      <div class="dashboard-grid">
+
+        <article class="dashboard-card reveal">
+          <span class="dashboard-icon">📚</span>
+          <h3>Courses</h3>
+          <strong class="dashboard-number">--</strong>
+          <p>Courses in progress</p>
+        </article>
+
+        <article class="dashboard-card reveal">
+          <span class="dashboard-icon">📝</span>
+          <h3>Tests Completed</h3>
+          <strong class="dashboard-number">--</strong>
+          <p>Your completed tests</p>
+        </article>
+
+        <article class="dashboard-card reveal">
+          <span class="dashboard-icon">🎯</span>
+          <h3>Average Score</h3>
+          <strong class="dashboard-number">--</strong>
+          <p>Your average performance</p>
+        </article>
+
+        <article class="dashboard-card reveal">
+          <span class="dashboard-icon">⏳</span>
+          <h3>Study Time</h3>
+          <strong class="dashboard-number">--</strong>
+          <p>Total learning time</p>
+        </article>
+
+      </div>
+
+      <div class="dashboard-panels">
+
+        <div class="dashboard-panel reveal">
+          <h3>Learning Progress</h3>
+          <p>आपकी प्रगति का चार्ट यहाँ दिखाई देगा।</p>
+          <div class="mini-bars">
+            <i style="height:30%"></i>
+            <i style="height:45%"></i>
+            <i style="height:60%"></i>
+            <i style="height:50%"></i>
+            <i style="height:75%"></i>
+            <i style="height:90%"></i>
+            <i style="height:70%"></i>
+          </div>
+          <small>Sample chart — real data requires an account and saved test results.</small>
+        </div>
+
+        <div class="dashboard-panel reveal">
+          <h3>Recent Activity</h3>
+          <div class="activity-list">
+            <p>📘 <span>Study Notes</span> <small>Activity preview</small></p>
+            <p>📝 <span>Mock Test</span> <small>Activity preview</small></p>
+            <p>🎯 <span>Practice Session</span> <small>Activity preview</small></p>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+        <!-- PERFORMANCE ANALYSIS -->
+    <section class="section" id="analysis">
+
+      <div class="section-heading reveal">
+        <span class="section-tag">SMART PERFORMANCE</span>
+        <h2>Understand Your <span class="gradient-text">Performance</span></h2>
+        <p>अपनी तैयारी को सिर्फ स्कोर से नहीं, गलतियों से भी समझें।</p>
+      </div>
+
+      <div class="analysis-grid">
+
+        <article class="analysis-card reveal">
+          <div class="analysis-icon">📊</div>
+          <h3>Score Analysis</h3>
+          <p>टेस्ट के स्कोर और समय के आधार पर प्रगति।</p>
+        </article>
+
+        <article class="analysis-card reveal">
+          <div class="analysis-icon">❌</div>
+          <h3>Wrong Answer Analysis</h3>
+          <p>गलत उत्तरों को पहचानकर उन्हें दोबारा अभ्यास करें।</p>
+        </article>
+
+        <article class="analysis-card reveal">
+          <div class="analysis-icon">🎯</div>
+          <h3>Weak Topic Detection</h3>
+          <p>कौन-से विषयों पर अधिक अभ्यास चाहिए, यह समझें।</p>
+        </article>
+
+        <article class="analysis-card reveal">
+          <div class="analysis-icon">💡</div>
+          <h3>Improvement Suggestions</h3>
+          <p>आपके वास्तविक टेस्ट परिणामों के आधार पर सुझाव।</p>
+        </article>
+
+      </div>
+
+      <div class="analysis-note reveal">
+        <strong>Important:</strong>
+        वास्तविक Performance Analysis के लिए विद्यार्थियों के टेस्ट उत्तर,
+        स्कोर और विषयवार परिणाम Database में सेव करना जरूरी होगा।
+      </div>
+
+    </section>
+
+    <!-- AI ASSISTANT -->
+    <section class="section ai-section" id="ai-assistant">
+
+      <div class="ai-content reveal">
+        <span class="section-tag">SMART LEARNING ASSISTANT</span>
+
+        <h2>
+          Meet Your
+          <span class="gradient-text">AI Study Assistant</span>
+        </h2>
+
+        <p>
+          कठिन विषयों को समझने, प्रश्नों के समाधान और पढ़ाई की योजना बनाने
+          में AI आधारित सहायता।
+        </p>
+
+        <div class="ai-features">
+          <div>✓ Explain difficult topics</div>
+          <div>✓ Help understand questions</div>
+          <div>✓ Suggest practice topics</div>
+          <div>✓ Support personalized learning</div>
+        </div>
+
+        <button class="btn btn-primary btn-large" id="openAI">
+          Open AI Assistant →
+        </button>
+
+        <p class="small-note">
+          AI सुविधा को सक्रिय करने के लिए सुरक्षित Backend और AI API की आवश्यकता होगी।
+        </p>
+      </div>
+
+      <div class="ai-visual reveal">
+        <div class="ai-orb">✦</div>
+        <div class="ai-orb-ring"></div>
+        <div class="ai-floating ai-one">🤖</div>
+        <div class="ai-floating ai-two">💡</div>
+        <div class="ai-floating ai-three">🧠</div>
+      </div>
+
+    </section>
+
+    <!-- STUDY PLANNER -->
+    <section class="section" id="planner">
+
+      <div class="section-heading reveal">
+        <span class="section-tag">DAILY STUDY PLANNER</span>
+        <h2>Plan Your <span class="gradient-text">Success</span></h2>
+        <p>अपने दैनिक लक्ष्य व्यवस्थित करें।</p>
+      </div>
+
+      <div class="planner-card reveal">
+
+        <div class="planner-form">
+          <div>
+            <label for="taskInput">Study Task</label>
+            <input type="text" id="taskInput" placeholder="Example: Complete Mathematics Chapter 1">
+          </div>
+
+          <div>
+            <label for="taskDate">Date</label>
+            <input type="date" id="taskDate">
+          </div>
+
+          <div>
+            <label for="taskTime">Study Duration</label>
+            <select id="taskTime">
+              <option value="15 minutes">15 Minutes</option>
+              <option value="30 minutes">30 Minutes</option>
+              <option value="45 minutes">45 Minutes</option>
+              <option value="1 hour">1 Hour</option>
+              <option value="2 hours">2 Hours</option>
+            </select>
+          </div>
+
+          <button class="btn btn-primary" id="addTask">Add Task +</button>
+        </div>
+
+        <div class="planner-list" id="plannerList">
+          <div class="empty-state">
+            <span>📅</span>
+            <h3>Your Study Plan</h3>
+            <p>अपना पहला अध्ययन लक्ष्य जोड़ें।</p>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- LEADERBOARD -->
+    <section class="section" id="leaderboard">
+
+      <div class="section-heading reveal">
+        <span class="section-tag">STUDENT ACHIEVEMENTS</span>
+        <h2>Learning <span class="gradient-text">Leaderboard</span></h2>
+        <p>विद्यार्थियों की उपलब्धियों और अभ्यास प्रगति का स्थान।</p>
+      </div>
+
+      <div class="leaderboard-card reveal">
+
+        <div class="leaderboard-header">
+          <h3>Top Learners</h3>
+
+          <select id="leaderboardFilter">
+            <option value="all">All Time</option>
+            <option value="weekly">Weekly</option>
+            <option value="monthly">Monthly</option>
+          </select>
+        </div>
+
+        <div class="leaderboard-list" id="leaderboardList">
+          <div class="leaderboard-row">
+            <span class="rank">01</span>
+            <span class="leader-avatar">🎓</span>
+            <span class="leader-name">Leaderboard Preview</span>
+            <span class="leader-score">--</span>
+          </div>
+
+          <div class="leaderboard-row">
+            <span class="rank">02</span>
+            <span class="leader-avatar">📚</span>
+            <span class="leader-name">Student Data Required</span>
+            <span class="leader-score">--</span>
+          </div>
+
+          <div class="leaderboard-row">
+            <span class="rank">03</span>
+            <span class="leader-avatar">⭐</span>
+            <span class="leader-name">Connect Database</span>
+            <span class="leader-score">--</span>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- NOTIFICATIONS -->
+    <section class="section" id="notifications">
+
+      <div class="section-heading reveal">
+        <span class="section-tag">LATEST UPDATES</span>
+        <h2>Updates & <span class="gradient-text">Notifications</span></h2>
+        <p>महत्वपूर्ण जानकारी और नए अपडेट के लिए यह सेक्शन।</p>
+      </div>
+
+      <div class="notification-list reveal">
+
+        <article class="notification-card">
+          <span class="notification-icon">📢</span>
+          <div>
+            <h3>StudyHub Updates</h3>
+            <p>नए फीचर्स और अध्ययन सामग्री के अपडेट यहाँ दिखेंगे।</p>
+          </div>
+        </article>
+
+        <article class="notification-card">
+          <span class="notification-icon">📝</span>
+          <div>
+            <h3>Exam Notifications</h3>
+            <p>परीक्षा और टेस्ट से जुड़ी सूचनाओं के लिए स्थान।</p>
+          </div>
+        </article>
+
+        <article class="notification-card">
+          <span class="notification-icon">📚</span>
+          <div>
+            <h3>New Study Material</h3>
+            <p>नई Notes, PYQ और PDF सामग्री के अपडेट।</p>
+          </div>
+        </article>
+
+      </div>
+
+    </section>
+        <!-- PREMIUM -->
+    <section class="section premium-section" id="premium">
+
+      <div class="premium-card reveal">
+
+        <div class="premium-decoration">✦</div>
+
+        <span class="premium-label">STUDYHUB PREMIUM</span>
+
+        <h2>
+          Unlock More Ways to
+          <span class="gold-text">Learn</span>
+        </h2>
+
+        <p>
+          अतिरिक्त अध्ययन सामग्री, प्रीमियम टेस्ट और विस्तृत
+          Performance Analysis का प्रस्तावित पैकेज।
+        </p>
+
+        <div class="pricing-grid">
+
+          <div class="pricing-card free-plan">
+            <span class="plan-label">FREE PLAN</span>
+            <h3>Free</h3>
+            <div class="price">₹0</div>
+
+            <ul>
+              <li>✓ Selected Study Notes</li>
+              <li>✓ Selected PYQ</li>
+              <li>✓ Basic Practice</li>
+              <li>✓ Limited Mock Tests</li>
+              <li>✓ Basic Progress View</li>
+            </ul>
+
+            <button class="btn btn-outline" data-plan="free">
+              Explore Free
+            </button>
+          </div>
+
+          <div class="pricing-card premium-plan">
+            <span class="plan-label">PREMIUM PLAN</span>
+            <h3>Premium</h3>
+
+            <div class="price">
+              ₹10
+              <small>One-time proposed price</small>
+            </div>
+
+            <ul>
+              <li>✓ All Available Study Notes</li>
+              <li>✓ Full PYQ Collection</li>
+              <li>✓ Premium Mock Tests</li>
+              <li>✓ Detailed Solutions</li>
+              <li>✓ Advanced Question Bank</li>
+              <li>✓ AI Performance Analysis</li>
+              <li>✓ Weak Topic Detection</li>
+              <li>✓ Advanced Study Reports</li>
+              <li>✓ Extra Practice Challenges</li>
+            </ul>
+
+            <button class="btn btn-gold" id="premiumButton">
+              Explore Premium →
+            </button>
+          </div>
+
+        </div>
+
+        <p class="premium-note">
+          ₹10 lifetime access एक प्रस्तावित योजना है, सक्रिय भुगतान सुविधा नहीं।
+          Premium में शामिल सामग्री, शर्तें और उपलब्धता लॉन्च से पहले तय होंगी।
+          कोई वास्तविक भुगतान अभी न करें।
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+
+      <div class="section-heading reveal">
+        <span class="section-tag">HELP CENTER</span>
+        <h2>Frequently Asked <span class="gradient-text">Questions</span></h2>
+      </div>
+
+      <div class="faq-list reveal">
+
+        <details class="faq-item">
+          <summary>StudyHub क्या है? <span>+</span></summary>
+          <p>StudyHub एक Education Platform है जिसमें पढ़ाई, नोट्स, प्रश्न अभ्यास और परीक्षा की तैयारी की सुविधाएँ होंगी।</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>क्या StudyHub Free है? <span>+</span></summary>
+          <p>Free और Premium दोनों तरह की सुविधाओं की योजना है। उनकी अंतिम उपलब्धता लॉन्च के समय बताई जाएगी।</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>क्या मैं अपने Notes और PDF देख सकता हूँ? <span>+</span></summary>
+          <p>Notes और PDF Library के लिए वास्तविक अध्ययन सामग्री अपलोड और व्यवस्थित करनी होगी।</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>क्या मेरे Test Results सेव होंगे? <span>+</span></summary>
+          <p>इसके लिए Login System और Database तैयार करना होगा ताकि आपके परिणाम सुरक्षित रूप से सेव हो सकें।</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>क्या AI मेरी गलतियाँ समझ सकता है? <span>+</span></summary>
+          <p>AI Analysis को आपके वास्तविक टेस्ट परिणाम और गलत उत्तरों के आधार पर बनाया जाएगा।</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>क्या StudyHub मोबाइल पर चलेगा? <span>+</span></summary>
+          <p>वेबसाइट को मोबाइल, टैबलेट और कंप्यूटर के लिए Responsive बनाया जाएगा।</p>
+        </details>
+
+      </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+
+      <div class="contact-content reveal">
+        <span class="section-tag">CONTACT & SUPPORT</span>
+
+        <h2>
+          Need Help With
+          <span class="gradient-text">Learning?</span>
+        </h2>
+
+        <p>StudyHub से जुड़े सवाल और सहायता के लिए हमसे संपर्क करें।</p>
+
+        <button class="btn btn-primary btn-large" id="contactButton">
+          Contact Support →
+        </button>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="footer-main">
+
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-icon">✦</span>
+          <span>Study<span class="gradient-text">Hub</span></span>
+        </a>
+
+        <p>
+          Learn • Practice • Succeed
+          <br>
+          Your journey to better learning starts here.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <a href="#courses">Courses</a>
+        <a href="#resources">Study Resources</a>
+        <a href="#practice">Question Arena</a>
+        <a href="#exam">Mock Tests</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>StudyHub</h3>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#planner">Study Planner</a>
+        <a href="#leaderboard">Leaderboard</a>
+        <a href="#premium">Premium</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Support</h3>
+        <a href="#faq">FAQs</a>
+        <a href="#contact">Contact</a>
+        <a href="#notifications">Updates</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 StudyHub. All rights reserved.</p>
+      <p>LEARN • PRACTICE • SUCCEED</p>
+    </div>
+
+  </footer>
+
+  <!-- LOGIN / SIGNUP / GENERAL MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+
+    <div class="modal-box">
+
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+
+      <div id="modalBody">
+        <h2>Welcome to StudyHub</h2>
+        <p>अपनी Learning Journey शुरू करें।</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- EXAM MODAL -->
+  <div class="modal-overlay" id="examOverlay">
+
+    <div class="modal-box exam-modal">
+
+      <button class="modal-close" id="examClose" aria-label="Close">×</button>
+
+      <div id="examBody">
+        <h2>StudyHub Exam Center</h2>
+        <p>अपना अभ्यास शुरू करने के लिए टेस्ट चुनें।</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- AI MODAL -->
+  <div class="modal-overlay" id="aiOverlay">
+
+    <div class="modal-box ai-modal">
+
+      <button class="modal-close" id="aiClose" aria-label="Close">×</button>
+
+      <div id="aiBody">
+        <h2>StudyHub AI Assistant</h2>
+        <p>AI Assistant को सक्रिय करने के लिए Backend और AI API की जरूरत होगी।</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- JAVASCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>
